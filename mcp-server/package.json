@@ -1,0 +1,43 @@
+{
+  "name": "nlp-mcp-server",
+  "version": "2.0.0",
+  "description": "MCP Server for NLP Processing with Time Series Analysis",
+  "type": "module",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx src/index.ts",
+    "start": "node dist/index.js",
+    "test": "node test-mcp.cjs",
+    "test:python": "python3 python_scripts/test_runner.py"
+  },
+  "keywords": [
+    "mcp",
+    "nlp",
+    "time-series",
+    "audio-analysis"
+  ],
+  "author": "NLP Module Team",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "ws": "^8.14.2",
+    "python-shell": "^5.0.0",
+    "uuid": "^9.0.1"
+  },
+  "devDependencies": {
+    "@types/express": "^4.17.20",
+    "@types/node": "^20.8.0",
+    "@types/ws": "^8.5.8",
+    "@types/uuid": "^9.0.6",
+    "typescript": "^5.2.2",
+    "tsx": "^4.0.0",
+    "jest": "^29.7.0",
+    "@types/jest": "^29.5.6"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
